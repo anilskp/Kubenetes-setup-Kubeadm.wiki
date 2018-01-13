@@ -84,4 +84,5 @@ Edited part will be like this
 
 * Now go to master node and verify the cluster 
 >kubectl get nodes - o wide
+
 >kubectl get pods 

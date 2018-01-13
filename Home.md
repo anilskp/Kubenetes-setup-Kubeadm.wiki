@@ -1,6 +1,6 @@
 #  Kubenetes installation setup by step using Kubeadm 
 
-The set up is done on Ubuntu VMs on Virtual box created using Vagrant. The vagrantfile to create the VMs are available in the repository.
+The set up is done on Ubuntu VMs on Virtual box created using Vagrant. The [vagrantfile](https://github.com/anilskp/Kubenetes-setup-Kubeadm/blob/master/Vagrantfile) to create the VMs are available in the repository.
 
 1. Create 4 VM using Vagrant up. Cluster will be created with one master and 3 worker nodes
 

@@ -57,11 +57,16 @@ do the following in all nodes
 > sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
 > sudo chown $(id -u):$(id -g) $HOME/.kube/config
 
-* Download the file https://raw.githubusercontent.com/coreos/flannel/v0.9.1/Documentation/kube-flannel.yml using 
+* Download the file https://raw.githubusercontent.com/coreos/flannel/v0.9.1/Documentation/kube-flannel.yml 
+
+
 
 > wget https://raw.githubusercontent.com/coreos/flannel/v0.9.1/Documentation/kube-flannel.yml
 
 * edit the file and add the following "--iface=eth1" command: [ "/opt/bin/flanneld", "--ip-masq", "--kube-subnet-mgr"]
+* Refer the [Link](https://github.com/kubernetes/kubeadm/issues/139) for more details. 
+* This need to be done since in vagrant VMs, often eth0 is the defult first one.
+* In flannel, a default bridge is selected as the first one.  The host network interface is eth1 in our case 
 
 Edited part will be like this 
 

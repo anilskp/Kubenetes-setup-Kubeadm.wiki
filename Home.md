@@ -10,11 +10,12 @@ do the following in all nodes
 * Also delete/comment the line related swap volume in **/etc/fstab**
 
 * Install the latest Ubuntu updates and docker engine
-> apt-get update
 
-` apt-get install -y apt-transport-https ca-certificates curl software-properties-common`
+`apt-get update`
 
-> curl -fsSL https://download.docker.com/linux/ubuntu/gpg | apt-key add -
+`apt-get install -y apt-transport-https ca-certificates curl software-properties-common`
+
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | apt-key add -  `
 
 
 > add-apt-repository \
